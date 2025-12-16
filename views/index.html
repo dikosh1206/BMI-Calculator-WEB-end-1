@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>BMI Calculator</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <div class="wrapper">
+        <div class="bmi-card">
+            <h1>BMI Calculator</h1>
+            <form action="/calculate-bmi" method="POST">
+                <div class="input-group">
+                    <label for="weight">Weight (kg)</label>
+                    <input type="number" step="0.1" name="weight" id="weight" required>
+                </div>
+                <div class="input-group">
+                    <label for="height">Height (m)</label>
+                    <input type="number" step="0.01" name="height" id="height" required>
+                </div>
+                <button type="submit" class="btn">CALCULATE</button>
+            </form>
+        </div>
+    </div>
+</body>
+</html>
